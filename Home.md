@@ -2,11 +2,11 @@ Welcome to the 3Dsim wiki!
 
 用户手册
 
-[3Dsim_user_guide](https://github.com/zuoerfeng/3Dsim/blob/master/3Dsim_user_guide.pdf)
+[3Dsim_user_guide](https://github.com/zuoerfeng/3Dsim/blob/master/2_doc/3Dsim_user_guide.pdf)
 
 调试记录
 
-[3Dsim_debug_log](https://github.com/zuoerfeng/3Dsim/blob/master/3Dsim_debug_log.pdf)
+[3Dsim_debug_log](https://github.com/zuoerfeng/3Dsim/blob/master/2_doc/3Dsim_debug_log.pdf)
 
 更新记录
 3Dsim的一些运行问题及修改：
