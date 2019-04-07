@@ -8,6 +8,10 @@ Welcome to the 3Dsim wiki!
 
 [3Dsim_debug_log](https://github.com/zuoerfeng/3Dsim/blob/master/2_doc/3Dsim_debug_log.pdf)
 
+负载Trace文件
+
+[Trace文件](链接：https://pan.baidu.com/s/10MMbpjkBiuGhJv94_0zwHQ 提取码：p0ea)
+
 更新记录
 3Dsim的一些运行问题及修改：
 
